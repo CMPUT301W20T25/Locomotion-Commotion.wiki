@@ -1,0 +1,50 @@
+Copyright 2020 CMPUT301W20T25
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+MIT license 
+
+
+People:
+User: Any person or organization that uses LocomotionCommotion. This can be a driver or a rider. 
+Driver: A person who drives a vehicle transporting people. [1]
+Rider: A person who rides in the vehicle of a driver. [2]
+
+User Profile
+Username: A unique sequence of characters that the user can use to identify themselves and display for others. [3]
+Contact Information: A method of communication that drivers and riders can use to reach each other. 
+Rating: Reputation of a driver based on the number of “thumbs-up” and “thumbs-down” a driver has. [4]
+Thumbs-up: A positive score for the driver.
+Thumbs-down: A negative score for the driver. 
+
+Process
+Register: The process of creating an account.
+Login: The act of logging in to LocomotionCommotion through the input of username. [5]
+Ride Request: The act of asking for a driver to drive a rider between two locations. 
+Cancel Request: To make void of a previously open ride request. 
+Contact Driver: To communicate with the driver by means of phone or email. 
+Estimate Fare: The approximate amount of money the driver should receive for a ride. 
+Offer Fare: An amount the rider can add to the estimated fare for the driver. 
+Cancel Ride: To make void of an accepted ride request before the driver arrives.
+Status: The current state of a request which can vary from accepted, transporting passenger, and completed. 
+QR-Bucks: a QR code generated that a driver can scan to accept payment. 
+Ride Offer: The information a driver receives from a ride request. This includes the rider information, location, and offered payment. 
+
+
+Location
+Pick-up: The location where the rider would like the driver to start at. 
+Drop-off: The location where the rider would like the driver to stop at. 
+
+
+
+References:
+[1] https://www.dictionary.com/browse/driver
+[2] https://www.dictionary.com/browse/rider
+[3] https://www.dictionary.com/browse/username
+[4] https://www.dictionary.com/browse/login
+[5] https://www.dictionary.com/browse/rating
