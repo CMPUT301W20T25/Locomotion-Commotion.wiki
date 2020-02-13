@@ -19,7 +19,7 @@ Driver: A person who drives a vehicle transporting people. [1]
 Rider: A person who rides in the vehicle of a driver. [2]  
 
 
-**User Profile  **
+**User Profile**  
 Username: A unique sequence of characters that the user can use to identify themselves and display for others. [3]  
 Contact Information: A method of communication that drivers and riders can use to reach each other.  
 Rating: Reputation of a driver based on the number of “thumbs-up” and “thumbs-down” a driver has. [4]  
